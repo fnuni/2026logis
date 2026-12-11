@@ -1,16 +1,11 @@
 {
   "title": "Data for: Does a Feasible Route Guarantee a Feasible Laboratory Batch? A Critical Review of Decision Models for Specimen Transport and Laboratory Intake",
   "upload_type": "dataset",
-  "description": "Supplementary data and scripts for the critical review of decision models for specimen transport and laboratory intake. The archive contains the 32-study corpus, a codebook, independent coding sheets, agreement and reconciliation data, Scopus search and coverage results, the overlap with Lorenz et al. (2026), and analysis scripts.",
+  "description": "Supplementary data and scripts for the critical review of decision models for specimen transport and laboratory intake. The archive contains the 32-study corpus, a codebook, independent coding sheets, agreement and reconciliation data, the Scopus run log with the identifiers of all exported records, coverage results, the overlap with Lorenz et al. (2026), and a reproduction script that recomputes the reported results from these files with the Python standard library.",
   "creators": [
-    {
-      "name": "Nucci, Francesco",
-      "affiliation": "University of Salento"
-    },
-    {
-      "name": "Secundo, Giustina",
-      "affiliation": "LUM University Giuseppe Degennaro"
-    }
+    {"name": "Nucci, Francesco", "affiliation": "University of Salento"},
+    {"name": "Secundo, Giustina", "affiliation": "LUM University Giuseppe Degennaro"}
   ],
-  "license": "cc-by-4.0"
+  "license": "cc-by-4.0",
+  "version": "v1.0.1"
 }
